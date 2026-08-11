@@ -1,16 +1,26 @@
-## Hi there 👋
+Mohamed Shamil
 
-<!--
-**shamilpattupara/shamilpattupara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Engineering graduate (2025) with hands-on experience in full-stack web development using JavaScript, React.js, Node.js, Express.js, and MongoDB.
 
-Here are some ideas to get you started:
+Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* JavaScript
+* React.js
+* Node.js
+* Express.js
+* MongoDB
+* Git & GitHub
+
+Featured Project
+
+MERN Job Portal
+
+A full-stack job portal with recruiter and applicant roles, JWT authentication, REST APIs, and MongoDB integration.
+
+* Live Demo: https://mern-job-portal-black.vercel.app
+* GitHub: https://github.com/shamilpattupara/mern-job-portal
+
+Contact
+
+* Email: shamilshan101@gmail.com
+* LinkedIn: https://www.linkedin.com/in/mohamed-shamil-pattupara
